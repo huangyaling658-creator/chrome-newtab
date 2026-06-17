@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "My Dashboard",
+  "version": "2.0",
+  "description": "自定义新标签页 - 常用网站快捷入口",
+  "permissions": ["bookmarks"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "128": "icon128.png"
+  }
+}

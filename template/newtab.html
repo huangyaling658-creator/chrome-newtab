@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>New Tab</title>
+<link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+
+<!-- Bookmarks bar -->
+<div class="bookmarks-bar">
+  <div class="bm-scroll" id="bookmarksBar"></div>
+</div>
+
+<!-- Background image layer -->
+<div class="bg-image"></div>
+
+<!-- Add button -->
+<button class="add-btn-fixed" id="addBtnFixed">+ 添加</button>
+
+<div class="top-bar">
+  <div class="clock" id="clock"></div>
+  <div class="date" id="date"></div>
+</div>
+
+<div class="search-wrap">
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+    </svg>
+    <input type="text" id="searchInput" placeholder="搜索 Google 或输入网址" autofocus>
+  </div>
+</div>
+
+<div class="columns" id="columns"></div>
+
+<!-- Edit overlay -->
+<div class="edit-overlay" id="editOverlay">
+  <div class="edit-card">
+    <h3 id="editTitle">添加网站</h3>
+    <label>分类</label>
+    <select id="editCategory">
+      <option value="0">自媒体运营</option>
+      <option value="1">常用工具</option>
+      <option value="2">学习资源</option>
+    </select>
+    <label>名称</label>
+    <input type="text" id="editName" placeholder="如：知乎">
+    <label>网址</label>
+    <input type="text" id="editUrl" placeholder="https://zhihu.com">
+    <div class="edit-actions">
+      <button class="btn-cancel" id="cancelBtn">取消</button>
+      <button class="btn-save" id="saveBtn">保存</button>
+    </div>
+  </div>
+</div>
+
+<script src="newtab.js"></script>
+</body>
+</html>
